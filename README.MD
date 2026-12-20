@@ -1,6 +1,4 @@
-# kali-medusa-auth-lab
 
-> **Aviso ético e de laboratório:** Este projeto destina-se exclusivamente a fins educacionais e de auditoria autorizada em ambiente virtualizado isolado (`kali-linux-2026.3-vmware-amd64` no VMware Workstation). Não execute testes de autenticação ou força bruta contra sistemas, aplicações ou redes sem autorização expressa.
 
 ## Visão geral
 
